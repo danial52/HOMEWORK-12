@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.swiper-pagination3 > .swiper-pagination-bullet {
+  width: 40px;
+  height: 2px;
+  background-color: red;
+  border-radius: 0;
+}
+
+.main_slider {
+  display: flex;
+  align-items: center;
+  height: 100vh;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card_body {
+  display: flex;
+  background-color: #f3f3f3;
+  padding: 20px 40px 40px 20px;
+  border-radius: 10px;
+}
+
+.card {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+h4 {
+  font-size: 18px;
+}
+
+.card_text {
+  padding-top: 5px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.card_photo_desc {
+  padding: 20px 0 0 10px;
+}
+
+.card_body_descr {
+  background-color: #ffffff;
+  padding: 34px 34px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.swiper-pagination3 {
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .card {
+    width: 270px;
+  }
+}
+
+@media (min-width: 1140px) {
+  .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+}
